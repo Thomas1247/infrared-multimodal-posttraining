@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# Cache / test
+.pytest_cache/
+.tmp/
+.tmp_tests/
+
+# IDE
+.idea/
+.vscode/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Generated artifacts
+artifacts/
+docs_output/
+
+# Large experiment materials
+*.ipynb
+*.docx
+
+# Historical duplicate package
+LoRA-GRPO/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Secrets
+.env
+.env.*
